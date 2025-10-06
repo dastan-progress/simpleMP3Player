@@ -1,0 +1,33 @@
+button{
+	width: 60px;
+	height: 32px;
+	border-radius: 6px;
+}
+.content1{
+	background: #21287bb3;
+	width: 320px;
+	float: left;
+}
+
+#playList{
+	width: 260px;
+	height: 350px;
+	background: #21287bb3;
+	float: left;
+	margin-left: 20px;
+	padding: 10px;
+}
+
+.box1{
+	padding: 10px;
+}
+
+.box2{
+    width: 260px;
+	padding: 10px;
+	margin: auto;
+}
+
+.active{
+	background: #088;
+}
