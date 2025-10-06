@@ -1,6 +1,6 @@
 var count = 0; // отслеживает текущую песню
 
-// список песен в проигрователе и
+// список песен в проигрователе и обязательно песни должны быть локально загружены в папку "muz"!
 var songs = ["ARTUSH-strastnaya_sladkaya",
 			 "arash remix",
 			 "Dua Lipa – New Rules",
@@ -13,7 +13,7 @@ window.onload = function(){
 	var mp3 = document.getElementById("mp3");  //Получаем ссылку на audio элемент
 
 	document.getElementById("next").onclick = next;  /* *********************** */
-	document.getElementById("stop").onclick = stop;	 //Получаем ссылки на кнопок
+	document.getElementById("stop").onclick = stop;	 //Получаем ссылки на кнопоки
 	document.getElementById("play").onclick = play;
 	document.getElementById("prev").onclick = prev;  /* *********************** */
 
